@@ -121,7 +121,7 @@ a {
   width: 100px;
   height: 80px;
   border-radius: 18px;
-  background: var(--blue-deep);
+  background: blue;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -965,4 +965,5 @@ a {
 .reveal.delay-3 {
   transition-delay: 240ms;
 }
+
 
